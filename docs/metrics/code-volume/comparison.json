@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:22:08.485Z",
+  "generatedAt": "2026-12-18T08:07:58.008Z",
   "base": {
     "name": "nextclaw",
     "projectRoot": "/home/runner/work/nextclaw/nextclaw",
@@ -122,17 +122,17 @@
       ]
     },
     "totals": {
-      "files": 43483,
-      "totalLines": 9617182,
-      "blankLines": 493381,
-      "commentLines": 12118,
-      "codeLines": 9111683
+      "files": 43516,
+      "totalLines": 9648123,
+      "blankLines": 493831,
+      "commentLines": 12825,
+      "codeLines": 9141467
     }
   },
   "comparison": {
-    "baseMinusBenchmarkLines": -8962312,
-    "basePercentOfBenchmark": 1.64,
-    "benchmarkMultipleOfBase": 61,
-    "baseIsLighterByPercent": 98.36
+    "baseMinusBenchmarkLines": -8992096,
+    "basePercentOfBenchmark": 1.63,
+    "benchmarkMultipleOfBase": 61.2,
+    "baseIsLighterByPercent": 98.37
   }
 }
